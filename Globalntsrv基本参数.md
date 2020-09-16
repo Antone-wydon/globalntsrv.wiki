@@ -1,6 +1,6 @@
 # 读取报警基本参数
 ### GET方法<br>
-<table>
+<table width=100%>
 <tr><td>URL</td><td>	http://ip:port/sdkapi/params.cgi?cmd=getalarmparams</td></tr>
 <tr><td>路径</td><td>	sdkapi/params.cgi</td></tr>
 <tr><td>参数</td><td>	cmd为命令字，所有操作均通过cmd指定，为必填字段，当cmd=getalarmparams时为读取报警基本运行参数</td></tr>
@@ -10,7 +10,7 @@ Content详见【返回结果】</td></tr>
 </table>
 
 ### POST方法<br>
-<table>
+<table width=100%>
 <tr><td>URL</td><td>	http://ip:port/sdkapi/params.cgi</td></tr>
 <tr><td>路径</td><td>	sdkapi/params.cgi</td></tr>
 <tr><td>数据</td><td>	
