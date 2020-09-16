@@ -26,6 +26,17 @@ Port为可选项，当不采用80端口时必须要指定port，默认为10034<b
 Qurty为查询字符串<br>
 ## 其它约定
 本文档中仅以Linux下globalntsrv程序进行协议说明，windows版本协议仅url的区别。所以在windows下使用本套协议时，请注意url的正确性。详见章节【Globalntsdk约定】
+## Linux下globalntsrv的安装
+Linux下globalntsrv程序在Ubuntu16.04.12版本下编译，默认采用g++(Ubuntu 5.4.0)，可以提供g++ 4.8.5的编译版本。<br>
+在Linux环境下，建议将globalntsrv安装到/opt/acrs的目录下,程序默认以502端口做为报警接收端口，30502端口作为http服务端口。<br>
+Globalntsrv程序可以带参数运行，命令行格式 globalntsrv <参数1> <参数2> <参数3>，每个参数以空格分隔，参数1为报警接收端口，参数2为http服务端口(一般取报警接收端口+30000)，参数3为进程编号（从编号0开始），如采用多个报警接收端口，可以带参数运行多个globalntsrv
+如：<br>
+/opt/acrs/globalntsrv 502 30502 0<br>
+/opt/acrs/globalntsrv 503 30503 1<br>
+/opt/acrs/globalntsrv 504 30504 2<br>
+/opt/acrs/globalntsrv 505 30505 3<br>
+/opt/acrs/globalntsrv 506 30506 4<br>
+建议单进程管理500-600台主机<br>
 
 
 
